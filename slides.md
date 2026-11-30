@@ -1,7 +1,7 @@
 
 # Luna Valero
 
-#### Técnica Informática | Soporte Técnico y Sistemas (ASIR / SMR)
+##### Técnica Informática | Soporte Técnico y Sistemas (ASIR / SMR)
 
 * **Ubicación:** Paiporta, Valencia
 * **Contacto:** lunavalero5@gmail.com · +34 626 16 47 06
