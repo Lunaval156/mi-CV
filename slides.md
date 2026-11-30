@@ -1,7 +1,7 @@
 
 # Luna Valero
 
-### Técnica Informática | Soporte Técnico y Sistemas (ASIR / SMR)
+#### Técnica Informática | Soporte Técnico y Sistemas (ASIR / SMR)
 
 * **Ubicación:** Paiporta, Valencia
 * **Contacto:** lunavalero5@gmail.com · +34 626 16 47 06
@@ -10,6 +10,8 @@
 ---
 
 ## Perfil Profesional
+
+---
 
 ### ¿Quién soy?
 
@@ -23,6 +25,8 @@ Técnica en Sistemas Microinformáticos y Redes.
 
 ## Experiencia Profesional
 
+---
+
 #### **Técnica Informática — IES Andreu Alfaro (Paiporta, Valencia)**
 
 *Febrero-Junio 2026*
@@ -31,6 +35,8 @@ Técnica en Sistemas Microinformáticos y Redes.
 * **Mantenimiento:** Reparación y mantenimiento de equipos y aulas.
 * **Atención directa:** Soporte y asesoramiento técnico a profesores y alumnos.
 * **Entorno global:** Trabajo en equipo en un contexto de educación y cumplimiento de objetivos.
+
+---
 
 ### Trayectoria Internacional
 
@@ -47,6 +53,8 @@ Técnica en Sistemas Microinformáticos y Redes.
 
 ## Formación Académica
 
+---
+
 ### Educación y Titulaciones
 
 * **Administración de Sistemas Informáticos en Red (ASIR)**
@@ -60,11 +68,11 @@ Técnica en Sistemas Microinformáticos y Redes.
 * **Educación Secundaria Obligatoria (ESO)**
 * *IES Andreu Alfaro* — (2024)
 
-
-
 ---
 
 ## Competencias y Habilidades
+
+---
 
 ### Valor para el Puesto
 
@@ -78,6 +86,8 @@ Técnica en Sistemas Microinformáticos y Redes.
 ---
 
 ## Formación Complementaria y Cierre
+
+---
 
 ### Idiomas, Extras y Motivación
 
