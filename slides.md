@@ -81,7 +81,9 @@ Técnica en Sistemas Microinformáticos y Redes.
 
 ### Idiomas, Extras y Motivación
 
-* **Idiomas:** Inglés (Nivel A2 - lectura de documentación técnica y comunicación básica).
+* **Idiomas:** Inglés (Nivel A2 (Nivel Certificado) - lectura de documentación técnica y comunicación básica).
+                Castellano-Nativo
+                Valenciano-Nativo
 * **Prevención de Riesgos Laborales:** Formación básica (*IES La Sénia*, 2025).
 * **Ocio y Tiempo Libre:** Monitora de Tiempo Libre - Curso MAT (Agosto de 2025).
 
