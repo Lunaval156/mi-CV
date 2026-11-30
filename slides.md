@@ -1,6 +1,3 @@
----
-
-## Diapositiva 1: Portada
 
 # Luna Valero
 
@@ -12,11 +9,11 @@
 
 ---
 
-## Diapositiva 2: Perfil Profesional
+## Perfil Profesional
 
 ### ¿Quién soy?
 
-Técnica en Sistemas Microinformáticos y Redes, cursando actualmente 1.º de ASIR (Administración de Sistemas Informáticos en Red).
+Técnica en Sistemas Microinformáticos y Redes.
 
 * **Resolutiva y organizada:** Gran iniciativa y enfoque práctico.
 * **Orientada al cliente:** Trato cercano, paciente y empático en el soporte técnico.
@@ -24,22 +21,31 @@ Técnica en Sistemas Microinformáticos y Redes, cursando actualmente 1.º de AS
 
 ---
 
-## Diapositiva 3: Experiencia Profesional
+## Experiencia Profesional
+
+#### **Técnica Informática — IES Andreu Alfaro (Paiporta, Valencia)**
+
+*Febrero-Junio 2026*
+
+* **Diagnóstico y soporte:** Resolución eficiente de incidencias de hardware y software.
+* **Mantenimiento:** Reparación y mantenimiento de equipos y aulas.
+* **Atención directa:** Soporte y asesoramiento técnico a profesores y alumnos.
+* **Entorno global:** Trabajo en equipo en un contexto de educación y cumplimiento de objetivos.
 
 ### Trayectoria Internacional
 
 #### **Técnica Informática — Green Tech (Milán, Italia)**
 
-*Junio 2025*
+*Mayo-Junio 2025*
 
 * **Diagnóstico y soporte:** Resolución eficiente de incidencias de hardware y software.
-* **Mantenimiento:** Puesta a punto y organización de parques informáticos.
+* **Mantenimiento:** Reparación de equipos de segunda mano informáticos.
 * **Atención directa:** Soporte y asesoramiento técnico a clientes.
 * **Entorno global:** Trabajo en equipo en un contexto internacional y cumplimiento de objetivos.
 
 ---
 
-## Diapositiva 4: Formación Académica
+## Formación Académica
 
 ### Educación y Titulaciones
 
@@ -58,7 +64,7 @@ Técnica en Sistemas Microinformáticos y Redes, cursando actualmente 1.º de AS
 
 ---
 
-## Diapositiva 5: Competencias y Habilidades
+## Competencias y Habilidades
 
 ### Valor para el Puesto
 
@@ -71,7 +77,7 @@ Técnica en Sistemas Microinformáticos y Redes, cursando actualmente 1.º de AS
 
 ---
 
-## Diapositiva 6: Formación Complementaria y Cierre
+## Formación Complementaria y Cierre
 
 ### Idiomas, Extras y Motivación
 
@@ -79,6 +85,6 @@ Técnica en Sistemas Microinformáticos y Redes, cursando actualmente 1.º de AS
 * **Prevención de Riesgos Laborales:** Formación básica (*IES La Sénia*, 2025).
 * **Ocio y Tiempo Libre:** Monitora de Tiempo Libre - Curso MAT (Agosto de 2025).
 
-> **Objetivo:** Con muchas ganas de aportar mis conocimientos técnicos, seguir aprendiendo y formar parte de vuestro equipo.
+> **Objetivo:** Con muchas ganas de aportar mis conocimientos técnicos, seguir aprendiendo y formar parte del equipo.
 
 ---
