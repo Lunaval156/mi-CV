@@ -34,6 +34,8 @@ Técnica en Sistemas Microinformáticos y Redes.
 * **Atención directa:** Soporte y asesoramiento técnico a profesores y alumnos.
 * **Entorno global:** Trabajo en equipo en un contexto de educación y cumplimiento de objetivos.
 
+* https://portal.edu.gva.es/iesandreualfaro/ 
+
 ---
 
 ### Trayectoria Internacional
