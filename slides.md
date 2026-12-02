@@ -1,4 +1,4 @@
----
+
 marp: true
 theme: default
 paginate: true
@@ -51,7 +51,7 @@ style: |
   a {
     overflow-wrap: anywhere;
   }
----
+
 # Luna Valero
 
 * **Ubicación:** Paiporta, Valencia
