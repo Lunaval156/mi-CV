@@ -1,4 +1,57 @@
+---
+marp: true
+theme: default
+paginate: true
+style: |
+  section {
+    width: 1280px;
+    height: 720px;
+    padding: 25px 35px;
+    box-sizing: border-box;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.25;
+  }
 
+  h1 {
+    font-size: 25px;
+    margin: 0 0 8px;
+  }
+
+  h2 {
+    font-size: 17px;
+    margin: 8px 0 5px;
+  }
+
+  h3, h4 {
+    font-size: 14px;
+    margin: 6px 0 3px;
+  }
+
+  p, li {
+    font-size: 12px;
+    line-height: 1.25;
+  }
+
+  ul {
+    margin: 3px 0;
+  }
+
+  table {
+    width: 100%;
+    font-size: 11px;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    padding: 4px;
+  }
+
+  a {
+    overflow-wrap: anywhere;
+  }
+---
 # Luna Valero
 
 * **Ubicación:** Paiporta, Valencia
